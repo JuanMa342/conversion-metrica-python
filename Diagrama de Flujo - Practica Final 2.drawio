@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36" version="29.3.0">
+  <diagram name="Página-1" id="njE7nep-Qp5SfAKDZt5W">
+    <mxGraphModel dx="1106" dy="643" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="z4kjTz014jocQQN3Ppaz-3" edge="1" parent="1" source="z4kjTz014jocQQN3Ppaz-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="z4kjTz014jocQQN3Ppaz-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4kjTz014jocQQN3Ppaz-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="Inicio" vertex="1">
+          <mxGeometry height="80" width="80" x="370" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="z4kjTz014jocQQN3Ppaz-5" edge="1" parent="1" source="z4kjTz014jocQQN3Ppaz-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="z4kjTz014jocQQN3Ppaz-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4kjTz014jocQQN3Ppaz-2" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar mensaje: &quot;Por&lt;div&gt;favor, ingresar las medidas&lt;/div&gt;&lt;div&gt;de la pieza del mueble&lt;/div&gt;&lt;div&gt;(en cms): &quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="230" x="295" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="z4kjTz014jocQQN3Ppaz-4" parent="1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Convertir medida_en_pulgadas =&lt;div&gt;medida_en_cms / 2.54&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="230" x="295" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="z4kjTz014jocQQN3Ppaz-9" edge="1" parent="1" source="z4kjTz014jocQQN3Ppaz-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="z4kjTz014jocQQN3Ppaz-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="z4kjTz014jocQQN3Ppaz-6" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Mostrar mensaje: &quot;Las&lt;div&gt;medidas en pulgadas de la&lt;/div&gt;&lt;div&gt;pieza ingresada con: &quot; ,&lt;/div&gt;&lt;div&gt;medida_en_pulgadas&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="230" x="295" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="z4kjTz014jocQQN3Ppaz-7" edge="1" parent="1" source="z4kjTz014jocQQN3Ppaz-4" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="z4kjTz014jocQQN3Ppaz-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="570" as="sourcePoint" />
+            <mxPoint x="440" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="z4kjTz014jocQQN3Ppaz-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Fin" vertex="1">
+          <mxGeometry height="80" width="80" x="370" y="830" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
